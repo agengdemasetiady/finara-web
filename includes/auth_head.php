@@ -16,7 +16,7 @@ $authWide = !empty($authWide);
     <title><?= e($authTitle) ?> | FINARA</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E5A47'/%3E%3Cpath d='M9.5 10h13M9.5 16h8.75' stroke='%23FFFFFF' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='10.8' cy='22.2' r='2.1' fill='%23A7D7C5'/%3E%3C/svg%3E">
     <?= finara_font_head_tags() ?>
-    <link rel="stylesheet" href="<?= e(url('assets/css/style.css?v=24')) ?>">
+    <link rel="stylesheet" href="<?= e(url('assets/css/style.css?v=25')) ?>">
 </head>
 <body class="auth-body">
 <div class="auth-split">

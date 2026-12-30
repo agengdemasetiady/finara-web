@@ -1,4 +1,4 @@
-/* FINARA Design System v24 (Subtle Micro-Interactions, Instant Page Nav) */
+/* FINARA Design System v25 (Subtle Micro-Interactions, Instant Page Nav) */
 
 :root {
     --bg: #F7F8F6;
@@ -184,6 +184,8 @@ button, [role="button"], .nav-item, .bottom-nav-item, .bottom-nav-fab,
 .content {
     flex: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding: 24px 32px 40px;
 }
+.page-stack { display: flex; flex-direction: column; gap: 24px; }
+
 .period-inline { display: inline-flex; align-items: center; gap: 8px; }
 .period-inline .fn-select { width: 140px; }
 .period-inline .fn-select-btn { height: 36px; min-height: 36px; padding: 0 10px; font-size: 13.5px; background: var(--surface); }
@@ -303,13 +305,13 @@ button, [role="button"], .nav-item, .bottom-nav-item, .bottom-nav-fab,
     position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px;
     background: var(--surface-subtle); border: 1px solid var(--border); border-radius: var(--radius-sm);
 }
+.seg-option { position: relative; z-index: 1; cursor: pointer; margin: 0; }
 .seg-option input { display: none; }
 .seg-option span {
     display: flex; align-items: center; justify-content: center; height: 36px; border-radius: 6px;
     font-size: 14px; font-weight: 500; color: var(--text-secondary);
 }
-.seg-option input:checked + span { color: var(--text); font-weight: 600; }
-.seg-option input:checked + span { background: var(--surface); border: 1px solid var(--border); }
+.seg-option input:checked + span { color: var(--text); font-weight: 600; background: var(--surface); border: 1px solid var(--border); }
 
 .chart-box { position: relative; height: 248px; width: 100%; }
 .chart-box.donut-box { max-width: 520px; height: 248px; margin: 0 auto; }

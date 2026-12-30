@@ -1,4 +1,4 @@
-/* FINARA Landing Page v24 (Subtle Everyday Transitions) */
+/* FINARA Landing Page v26 (Subtle Everyday Transitions) */
 :root {
     --lp-bg: #F7F8F6; --lp-surface: #FFFFFF; --lp-border: #E3E7E4; --lp-border-strong: #CBD3CE;
     --lp-text: #14201C; --lp-secondary: #5B6963; --lp-primary: #0E5A47; --lp-primary-hover: #0A4536; --lp-primary-soft: #E8F1EE;
@@ -135,4 +135,254 @@ button { font-family: inherit; touch-action: manipulation; }
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: 0.01ms !important; }
     .lp-shot-frame:hover, .lp-btn:active { transform: none !important; }
+}
+
+
+/* =====================================================================
+ * v26 Tentang (Tim Pengembang) & Kontak Sections
+ * ===================================================================== */
+.lp-mb-12 {
+    margin-bottom: 12px;
+}
+
+.lp-about-head {
+    max-width: 680px;
+    margin-bottom: 28px;
+}
+
+.lp-section-lead {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--lp-secondary);
+}
+.lp-section-lead strong {
+    color: var(--lp-text);
+    font-weight: 600;
+}
+
+.lp-team-panel {
+    background: var(--lp-surface);
+    border: 1px solid var(--lp-border);
+    border-radius: var(--lp-radius);
+    overflow: hidden;
+}
+
+.lp-team-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 14px 20px;
+    background: var(--lp-bg);
+    border-bottom: 1px solid var(--lp-border);
+}
+
+.lp-team-bar-title {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--lp-text);
+}
+
+.lp-team-bar-meta {
+    font-size: 13px;
+    color: var(--lp-secondary);
+}
+
+.lp-team-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.lp-team-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--lp-border);
+    border-right: 1px solid var(--lp-border);
+    min-width: 0;
+}
+
+.lp-team-item:nth-child(2n) {
+    border-right: none;
+}
+
+.lp-team-item:last-child {
+    border-bottom: none;
+}
+
+.lp-team-item:nth-last-child(2):nth-child(odd) {
+    border-bottom: none;
+}
+
+.lp-team-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--lp-primary-soft);
+    color: var(--lp-primary);
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.lp-team-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.lp-team-info strong {
+    display: block;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--lp-text);
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.lp-team-nim {
+    display: block;
+    font-size: 13px;
+    color: var(--lp-secondary);
+    font-variant-numeric: tabular-nums;
+    margin-top: 2px;
+}
+
+.lp-team-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 9px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    background: var(--lp-bg);
+    color: var(--lp-secondary);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.lp-team-badge.is-lead {
+    background: var(--lp-primary-soft);
+    color: var(--lp-primary);
+    font-weight: 600;
+}
+
+.lp-contact-panel {
+    background: var(--lp-surface);
+    border: 1px solid var(--lp-border);
+    border-radius: var(--lp-radius);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow: hidden;
+}
+
+.lp-contact-cell {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 24px;
+    min-width: 0;
+}
+
+.lp-contact-cell + .lp-contact-cell {
+    border-left: 1px solid var(--lp-border);
+}
+
+.lp-contact-ico {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--lp-radius-sm);
+    background: var(--lp-primary-soft);
+    color: var(--lp-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.lp-contact-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.lp-contact-label {
+    display: block;
+    font-size: 12.5px;
+    color: var(--lp-secondary);
+    margin-bottom: 2px;
+}
+
+.lp-contact-val {
+    display: block;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--lp-text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.lp-footer-brand {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+}
+
+.lp-footer-copy {
+    font-size: 13px;
+    color: var(--lp-secondary);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .lp-contact-val:hover {
+        color: var(--lp-primary);
+        text-decoration: underline;
+    }
+}
+
+@media (max-width: 900px) {
+    .lp-team-list,
+    .lp-contact-panel {
+        grid-template-columns: 1fr;
+    }
+    .lp-team-item {
+        border-right: none;
+    }
+    .lp-team-item:nth-last-child(2):nth-child(odd) {
+        border-bottom: 1px solid var(--lp-border);
+    }
+    .lp-contact-cell + .lp-contact-cell {
+        border-left: none;
+        border-top: 1px solid var(--lp-border);
+    }
+}
+
+@media (max-width: 767px) {
+    .lp-team-bar,
+    .lp-team-item,
+    .lp-contact-cell {
+        padding: 14px 16px;
+    }
+    .lp-contact-cell {
+        flex-wrap: wrap;
+    }
+    .lp-contact-cell .lp-btn {
+        width: 100%;
+        min-height: 44px;
+    }
+    .lp-footer-links {
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
 }

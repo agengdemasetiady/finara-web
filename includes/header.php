@@ -35,7 +35,7 @@ $flashes = get_flashes();
     <title><?= e($pageTitle) ?> | FINARA</title>
     <script>try{var _r=localStorage.getItem('finara_rail_collapsed');if(window.innerWidth>=768&&(_r==='1'||(_r===null&&window.innerWidth<1024))){document.documentElement.setAttribute('data-rail','collapsed');}}catch(e){}</script>
     <?= finara_font_head_tags() ?>
-    <link rel="stylesheet" href="<?= e(url('assets/css/style.css?v=24')) ?>">
+    <link rel="stylesheet" href="<?= e(url('assets/css/style.css?v=25')) ?>">
     <?php if (!empty($loadCharts)): ?>
         <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
     <?php endif; ?>

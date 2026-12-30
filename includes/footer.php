@@ -194,7 +194,7 @@
 </div>
 <?php endif; ?>
 
-<script src="<?= e(url('assets/js/app.js?v=24')) ?>" defer></script>
+<script src="<?= e(url('assets/js/app.js?v=25')) ?>" defer></script>
 <?php if (!empty($inlineScripts)): ?>
     <?= $inlineScripts ?>
 <?php endif; ?>
